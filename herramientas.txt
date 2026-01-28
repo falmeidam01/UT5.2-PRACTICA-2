@@ -1,0 +1,11 @@
+Compilar:
+..\jdk-25\bin\javac -d compilados fuentes\Facturador.java
+
+Ejecutar:
+..\jdk-25\bin\java -cp compilados Facturador
+
+Para compilar test:
+..\jdk-25\bin\javac -cp compilados;tests\lib\junit-jupiter-api-5.9.2.jar -d tests\compilados tests\FacturadorTest.java
+
+Para ejecutar test:
+..\jdk-25\bin\java -jar tests\lib\junit-platform-console-standalone-1.9.2.jar -cp compilados;tests\compilados --scan-class-path
